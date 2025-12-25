@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 7</title>
+</head>
+<body>
+    <input id="user_input" type="text" placeholder="enter your number" oninput="numberCheck()">
+    <p>Your number is... <span id="result"></span></p>
+    <a href="index.html">Quay lại</a>
+    <script>
+        function numberCheck(){
+            const user_input = document.getElementById("user_input").value;
+            const regex = /\d+/g;
+
+            const match = user_input.match(regex);
+
+            if(match) {
+                const number = parseInt(match.join(""));
+                if(number % 2 !== 0  ){
+                    document.getElementById("result").innerHTML = `<span>False (So le)</span>`;
+                }
+                else document.getElementById("result").innerHTML = `<span>True (So chan)</span>`;
+            
+            }
+        }
+    </script>
+</body>
+</html>

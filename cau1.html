@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 1</title>
+</head>
+<body>
+    <input placeholder="Text here" type="text" id="user_input" oninput = "countLetter()">
+    <p>Số lần xuất hiện chữ "d" trong câu: <span id="result">0</span></p>
+    <a href="index.html">Quay lại</a>
+    <script>
+        function countLetter(){
+            const testCase_1 = "This is a test case found how many D in this sentence!";
+            const testCase_2 = " My friend Dylan got distracted in school.";
+            
+            const count_input = document.getElementById("user_input").value;
+            let count = 0;
+    
+            for (let c of count_input){
+                if(c.toLowerCase() === 'd'){
+                    count++;
+                }
+            }
+    
+            document.getElementById("result").innerText = count;
+        }
+        
+    </script>
+</body>
+</html>

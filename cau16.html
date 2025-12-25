@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 16</title>
+</head>
+<body>
+    <input type="text" name="" id="user_input" placeholder="Type here" oninput="holdChar()">
+    <p>Your: <span id="result"></span></p>
+    <a href="index.html">Quay lại</a>
+
+    <script>
+        function holdChar(){
+            const user_input = document.getElementById("user_input").value;
+            const regex = /(?=[A-Z])/g; 
+            const hold_match = user_input.replace(regex, " ");
+
+            document.getElementById("result").innerText = hold_match;
+        }
+    </script>
+</body>
+</html>

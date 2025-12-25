@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 11</title>
+</head>
+<body>
+    <input type="text" placeholder="Text here" id="user_input" oninput = "moveUpcase()">
+    <p>Your new word: <span id="result"></span></p>
+    <a href="index.html">Quay lại</a>
+
+    <script>
+        function moveUpcase(){
+            const user_input = document.getElementById("user_input").value;
+            const upCase = (user_input.match(/[A-Z]/g) || []).join("");
+            const lowCase =  user_input.replace(/[A-Z]/g, "");
+
+            document.getElementById("result").innerHTML = `${upCase}${lowCase}`;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 30</title>
+</head>
+<body>
+    <input type="text" id="user_input" placeholder="Nhập văn bản..." oninput="checkPureInput()">
+    <p>Hợp lệ: <span id="result">false</span></p>
+    <a href="index.html">Quay lại</a>
+
+    <script>
+        function checkPureInput(){
+            const user_input = document.getElementById("user_input").value;
+            
+            const onlyLetters = /^[a-zA-Z]+$/;
+            
+            const onlyNumbers = /^\d+$/;
+            const isValid = onlyLetters.test(user_input) || onlyNumbers.test(user_input);
+
+            const resultSpan = document.getElementById("result");
+            resultSpan.innerText = isValid;
+            resultSpan.style.color = isValid ? "green" : "red";
+        }
+    </script>
+</body>
+</html>

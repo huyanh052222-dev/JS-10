@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" placeholder="Text here" oninput="owoConvert()" id="user_input">
+    <p id="result"></p>
+    <a href="index.html">Quay lại</a>
+
+    <script>
+        function owoConvert(){
+            const user_input = document.getElementById("user_input").value;
+
+            const convertPart1 = user_input.replace(/[i]/g, 'wi');            
+            const convertPart2 = convertPart1.replace(/[e]/g, 'we');
+
+            document.getElementById("result").innerHTML = `
+                <div>Convert to: ${convertPart2} owo</div>
+            `
+        }
+    </script>
+</body>
+</html>

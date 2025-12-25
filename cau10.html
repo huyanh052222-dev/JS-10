@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 10</title>
+</head>
+<body>
+    <input type="text" id="user_input" oninput="checkDecimal()" placeholder="Enter your number">
+    <p>Your decimal number have... <span id="result"></span></p>
+    <a href="index.html">Quay lại</a>
+
+    <script>
+        function checkDecimal(){
+            const user_input = document.getElementById("user_input").value;
+            const regex = /\.(\d+)/;
+
+            const match = user_input.match(regex);
+
+            if(match){
+                const lengthDecimal = match[1];
+                document.getElementById("result").innerText = lengthDecimal.length;
+            }
+            else {
+                document.getElementById("result").innerText = "0";
+            }
+        }
+    </script>
+</body>
+</html>

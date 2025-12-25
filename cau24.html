@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 24</title>
+</head>
+<body>
+    <input type="text" id="user_input" placeholder="Nhập văn bản..." oninput="processABC()">
+    <p>Result: <span id="result"></span></p>
+    <a href="index.html">Quay lại</a>
+
+    <script>
+        function processABC(){
+            const user_input = document.getElementById("user_input").value;
+            const regex = /[abc]/gi;
+            const resultSpan = document.getElementById("result");
+
+            if (user_input.length > 0 && regex.test(user_input)) {
+                const modified = user_input.replace(regex, "");
+                resultSpan.innerText = modified;
+            } else if (user_input.length === 0) {
+                resultSpan.innerText = "";
+            } else {
+                resultSpan.innerText = "null";
+            }
+        }
+    </script>
+</body>
+</html>

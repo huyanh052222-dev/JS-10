@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cau 25</title>
+</head>
+<body>
+    <input type="text" id="user_input" placeholder="Type..." oninput="nguyemDD()">
+    <p>Result <span id="result"></span></p>
+    <a href="index.html">Quay lai</a>
+
+    <script>
+        function nguyemDD(){
+            const user_input = document.getElementById("user_input").value;
+            
+            const regex = /([aeiou])/gi;
+            const dashed = user_input.replace(regex, "-$1-");
+
+            document.getElementById("result").innerText = dashed;
+        }
+    </script>
+</body>
+</html>

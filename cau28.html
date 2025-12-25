@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 28</title>
+</head>
+<body>
+    <input type="text" id="user_input" placeholder="Nhập văn bản..." oninput="checkAdverbs()">
+    <p>Kết quả: <span id="result"></span></p>
+    <a href="index.html">Quay lại</a>
+    <script>
+        function checkAdverbs(){
+            const user_input = document.getElementById("user_input").value;
+            
+            const regex = /[a-z]+ly\b/gi;
+
+            const matches = user_input.match(regex) || [];
+
+            document.getElementById("result").innerText = matches.length;
+        }
+    </script>
+</body>
+</html>

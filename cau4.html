@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 4</title>
+</head>
+<body>
+    <h3>Tìm slug của link, nhập link của bạn:</h3>
+    <input type="text" placeholder="Type your link" id="user_input" oninput="slugTest()">
+    <p id="result_box">Your result: <span id="result"></span> </p>
+    <a href="index.html">Quay lại</a>
+
+    <script>
+        function slugTest(){
+            const user_input = document.getElementById("user_input").value;
+
+            const regex = /\/([^\/]+)\/?$/;
+            const match = user_input.match(regex);
+
+            if(match && match[1]){
+                document.getElementById("result").innerText = match[1];
+            }
+
+
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 13</title>
+</head>
+<body>
+    <input type="text" id="user_input" placeholder="Type your code" oninput="checkCode()">
+    <p>Your code is: <span id="result"></span></p>
+    <a href="index.html">Quay lại</a>
+    <script>
+        function checkCode(){
+            const user_input = document.getElementById("user_input").value;
+            
+            const regex_char = /[a-zA-Z]/g;
+            const regex_num = /[\d]/g;
+
+            const match_1 = (user_input.match(regex_char) || []).join("");
+            const match_2 = (user_input.match(regex_num) || []).join("");
+
+            document.getElementById("result").innerText = `"${match_1}" and "${match_2}"`;
+        }
+    </script>
+</body>
+</html>

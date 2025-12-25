@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 6</title>
+</head>
+<body>
+    <input oninput="timeCollect()" placeholder="Text here" type="text" id="user_input">
+    <p>Your result: <span id="result"></span></p>
+    <a href="index.html">Quay lại</a>
+    <script>
+        function timeCollect() {
+            const user_input = document.getElementById("user_input").value;
+            const regex = /\b([01]?\d|2[0-3]):[0-5]\d\b/g;
+
+            const match = user_input.match(regex);
+
+            document.getElementById("result").innerText = match;
+        }
+    </script>
+</body>
+</html>

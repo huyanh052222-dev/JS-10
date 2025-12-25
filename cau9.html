@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 9</title>
+</head>
+<body>
+    <input type="text" placeholder="Enter your file" oninput="checkFile()" id="user_input">
+    <p>Your file is.... <span id="result"></span></p>
+    <a href="index.html">Quay lại</a>
+
+    <script>
+        function checkFile(){
+            const user_input = document.getElementById("user_input").value;
+            const regex = /\.js$/i;
+            const regex_2 = /\.jsx$/i;
+
+            if(regex.test(user_input) || regex_2.test(user_input)){
+                document.getElementById("result").innerHTML = `<span>Correct</span>`;
+            } else {
+                document.getElementById("result").innerHTML = `<span>Incorrect</span>`;
+            }
+        }
+    </script>
+</body>
+</html>

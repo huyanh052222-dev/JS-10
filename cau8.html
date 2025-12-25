@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 8</title>
+</head>
+<body>
+    <input type="text" name="" id="user_input" oninput="checkZip()">
+    <p>Your zip is... <span id="result"></span></p>
+    <a href="index.html">Quay lại</a>
+
+    <script>
+        function checkZip(){
+            const user_input = document.getElementById("user_input").value;
+            const regex = /^\d{5}$/;
+
+            if(regex.test(user_input)) {
+                document.getElementById("result").innerHTML = `<span>Correct</span>`;
+            } else {
+                document.getElementById("result").innerHTML = `<span>Incorrect</span>`;
+            }
+
+        }
+    </script>
+</body>
+</html>

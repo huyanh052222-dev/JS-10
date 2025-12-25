@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 27</title>
+</head>
+<body>
+    <input type="text" id="user_input" placeholder="Nhập văn bản..." oninput="vowelToNum()">
+    <p>Kết quả: <span id="result1"></span> <span id="result2"></span></p>
+    <a href="index.html">Quay lại</a>
+
+    <script>
+        function vowelToNum(){
+            const user_input = document.getElementById("user_input").value;
+            
+            const regex_char = /[a-z]/gi;
+            const regex_num = /\d/g;
+            const char_count = (user_input.match(regex_char) || []).length;
+            const num_count = (user_input.match(regex_num) || []).length;
+            
+            document.getElementById("result1").innerText = char_count;
+            document.getElementById("result2").innerText = num_count;   
+        }
+    </script>
+</body>
+</html>

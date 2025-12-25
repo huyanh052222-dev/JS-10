@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 17</title>
+</head>
+<body>
+    <input type="text" placeholder="Type here" oninput="checkNA()" id="user_input">
+    <p>Bạn có... <span id="result"></span></p>
+    <a href="index.html">Quay lại</a>
+
+    <script>
+        function checkNA(){
+            const user_input = document.getElementById("user_input").value;
+            const regex = /[ueoai]/g;
+            const match = user_input.match(regex)|| [];
+            
+            document.getElementById("result").innerText = match.length;
+        }
+    </script>
+</body>
+</html>

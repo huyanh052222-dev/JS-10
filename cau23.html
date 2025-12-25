@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 23</title>
+</head>
+<body>
+    <input type="text" id="user_input" placeholder="text here" oninput="capsLock()">
+    <p>Result: <span id="result"></span></p>
+    <a href="index.html">Quay lai</a>
+
+    <script>
+        function capsLock(){
+            const user_input = document.getElementById("user_input").value;
+            const regex = /\b[a-z]/g;
+
+            const capitalized = user_input.replace(regex, (char) => char.toUpperCase());
+
+            document.getElementById("result").innerText = capitalized;
+        }
+    </script>
+
+</body>
+</html>

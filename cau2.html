@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 2</title>
+</head>
+<body>
+    <input placeholder="Text here" id="user_input" type="text" oninput="scotlandYell()">
+    <p id="output">This is how Scotland people speak: <span id="result"></span></p>
+    <a href="index.html">Quay lại</a>
+    <script>
+        function scotlandYell(){
+            const user_input = document.getElementById("user_input").value.toUpperCase();
+
+            const convertText = user_input.replace(/[UEOAI]/g, 'E');
+            
+            document.getElementById("result").innerText = convertText;
+        }
+    </script>
+</body>
+</html>

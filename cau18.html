@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 18</title>
+</head>
+<body>
+    <input type="text" name="" id="user_input" placeholder="Dont text Bomb!" oninput="checkBum()">
+    <p>Your sentence is: <span id="result"></span></p>
+    <a href="index.html">Quay lại</a>
+
+    <script>
+        function checkBum(){
+            const user_input = document.getElementById("user_input").value;
+            const regex = /bomb/i;
+
+            if(regex.test(user_input)){
+                document.getElementById("result").innerText = "Duck!!";
+            } else {
+                document.getElementById("result").innerText = "Safe!!";
+            }
+        }
+    </script>
+</body>
+</html>

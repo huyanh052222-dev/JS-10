@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 19</title>
+</head>
+<body>
+    <input type="text" placeholder="Give me your text" id="user_input" oninput="deleteNA()">
+    <p>Your new sentence: <span id="result"></span></p>
+    <a href="index.html">Quay lại</a>
+
+    <script>
+        function deleteNA(){
+            const user_input = document.getElementById("user_input").value;
+            const regex = /[ueoai]/g;
+            const deleted = user_input.replace(regex, "");
+            document.getElementById("result").innerText = deleted;
+        }
+    </script>
+</body>
+</html>

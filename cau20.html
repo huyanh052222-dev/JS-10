@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 20</title>
+</head>
+<body>
+    <input type="text" placeholder="Type here" oninput="nguyenAm()" id="user_input">
+    <p>Số nguyên âm: <span id="result"></span></p>
+    <a href="index.html">Quay lại</a>
+    <script>
+        function nguyenAm(){
+            const user_input = document.getElementById("user_input").value;
+            const regex = /[ueoai]/i;
+            const index = user_input.search(regex);
+
+            document.getElementById("result").innerText = index !== -1 ? index : "";
+        }
+    </script>
+</body>
+</html>

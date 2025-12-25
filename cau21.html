@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 21</title>
+</head>
+<body>
+    <input type="text" placeholder="Type" id="user_input" oninput="countSpec()">
+    <p>Count (# and +) : <span id="result1"></span> <span id="result2"></span></p>
+    <a href="index.html">Quay lai</a>
+
+    <script>
+        function countSpec(){
+            const user_input = document.getElementById("user_input").value;
+            const mark = /[#]/g;
+            const plus = /\+/g;
+
+            const mark_result = (user_input.match(mark) || []).length;
+            const plus_result = (user_input.match(plus) || []).length;
+
+            document.getElementById("result1").innerText = mark_result;
+            document.getElementById("result2").innerText = plus_result;
+        }
+    </script>
+</body>
+</html>

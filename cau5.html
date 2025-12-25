@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 5</title>
+</head>
+<body>
+    <input oninput="numberTest()" type="text" id="user_input">
+    <p>Your result: <span id="result"></span></p>
+    <a href="index.html">Quay lại</a>
+    <script>
+        function numberTest(){
+            const user_input = document.getElementById("user_input").value;
+
+            const convertNum = user_input.replace(/[\d]/g, "");
+            const convertNumPart = convertNum.replace(/[\W]/g, "");
+
+            document.getElementById("result").innerText = convertNumPart;
+        }
+    </script>
+</body>
+</html>
